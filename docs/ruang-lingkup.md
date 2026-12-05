@@ -33,3 +33,7 @@ Berikut adalah fitur-fitur yang dikecualikan dari rilis pertama KantinKita:
 2. **Integrasi Payment Gateway Otomatis** — Pemrosesan pemotongan saldo e-wallet atau rekening bank secara otomatis melalui API pihak ketiga.
 3. **Program Loyalitas, Poin Reward, dan Voucher Diskon** — Pengumpulan poin transaksi serta kode promo dinamis untuk pelanggan.
 4. **Aplikasi Mobile Native Terpisah (Android & iOS)** — Pengembangan aplikasi native khusus di luar antarmuka web responsif.
+
+### Alasan Pengecualian Fitur
+- **Layanan Pesan-Antar Makanan (Delivery Service):** Fitur ini dikecualikan pada rilis pertama karena membutuhkan kesiapan operasional tambahan di luar aplikasi, seperti penugasan kurir internal kampus, pelacakan lokasi gedung/ruang kelas secara *real-time*, serta perhitungan biaya antar. Pada rilis awal, tim memprioritaskan penyelesaian masalah antrean melalui alur *preorder* dengan pengambilan langsung (*pickup*) di stan kantin agar sistem dapat segera digunakan secara efektif.
+- **Integrasi Payment Gateway Otomatis:** Integrasi langsung ke API penyedia pembayaran pihak ketiga memerlukan proses legalitas merchant, sertifikasi keamanan transaksi, serta biaya administrasi per transaksi. Oleh karena itu, pada rilis pertama kasir cukup mencatat metode pembayaran (tunai atau QRIS statis stan) agar pengembangan tetap ringkas dan tepat waktu.
