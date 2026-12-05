@@ -27,3 +27,40 @@ KantinKita adalah aplikasi manajemen kantin kampus yang dirancang untuk membantu
 - `docs/kebutuhan-nonfungsional.md` — Daftar kebutuhan nonfungsional terukur (performa, keamanan, dll.).
 - `docs/user-stories.md` — Daftar user story yang terhubung ke GitHub Issue beserta prioritasnya.
 - `docs/acceptance-criteria.md` — Kriteria penerimaan untuk fitur-fitur utama.
+
+## Cara Menggunakan Repositori
+
+### 1. Mengkloning Repositori ke Komputer Lokal
+Jalankan perintah berikut pada terminal atau Git Bash:
+```bash
+git clone https://github.com/abipra-code/uts-kantinkita-24312001.git
+cd uts-kantinkita-24312001
+```
+
+### 2. Membaca dan Menelusuri Dokumentasi
+- Seluruh dokumen perencanaan dan spesifikasi kebutuhan tersimpan di dalam folder `docs/` dalam format Markdown (`.md`).
+- Dokumen dapat dibaca langsung melalui halaman GitHub maupun editor lokal (seperti Visual Studio Code) menggunakan fitur *Markdown Preview*.
+- Referensi nomor Issue (misalnya `#1`, `#3`, `#9`) di dalam `docs/kebutuhan-fungsional.md`, `docs/user-stories.md`, dan `docs/acceptance-criteria.md` terhubung langsung ke tab **Issues** di repositori GitHub.
+
+### 3. Alur Pembaruan Dokumentasi dengan Git
+Jika ingin melakukan perubahan atau penambahan dokumen:
+1. Pastikan cabang lokal sudah sinkron dengan repositori utama:
+   ```bash
+   git pull origin main
+   ```
+2. Lakukan perubahan pada berkas terkait, lalu periksa status perubahan:
+   ```bash
+   git status
+   ```
+3. Tambahkan berkas yang diubah dan buat *commit* dengan pesan deskriptif:
+   ```bash
+   git add <nama-berkas>
+   git commit -m "docs: deskripsi singkat perubahan"
+   ```
+4. Kirim perubahan ke repositori GitHub:
+   ```bash
+   git push origin main
+   ```
+
+### 4. Catatan Keamanan
+Jangan pernah menyimpan kredensial, token akses, kata sandi, API key, atau data pribadi sensitif di dalam repositori publik ini.
